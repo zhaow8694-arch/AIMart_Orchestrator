@@ -9,3 +9,5 @@ export {
   migrateAuditJsonl,
   unparseableLineToLedgerInput,
 } from "./migrate";
+export { runnerEventToLedgerInput, recordRunnerEvent, recordRunnerRun } from './runner-events';
+export type { RunnerLedgerContext } from './runner-events';
